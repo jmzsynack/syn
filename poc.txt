@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html>
+<head><title>Security PoC</title></head>
+<body>
+    <h1>Subdomain Takeover Proof of Concept</h1>
+    <p>This domain is safely controlled Synack SRT.</p>
+</body>
+</html>
